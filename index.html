@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Proyectos y Obras Nalora SL - Reformas en Galapagar</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Montserrat, Inter, JetBrains Mono -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Montserrat:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "primary-fixed": "#d5e3ff",
+                "on-surface-variant": "#43474f",
+                "on-primary-fixed-variant": "#1f477b",
+                "surface-variant": "#e2e2e5",
+                "on-tertiary-fixed-variant": "#43474a",
+                "inverse-on-surface": "#f0f0f3",
+                "on-primary-fixed": "#001b3c",
+                "on-error": "#ffffff",
+                "tertiary": "#1b1f21",
+                "background": "#f9f9fc",
+                "on-secondary-fixed-variant": "#5e4200",
+                "secondary-fixed": "#ffdea8",
+                "outline": "#737780",
+                "on-background": "#1a1c1e",
+                "secondary-fixed-dim": "#ffba20",
+                "secondary": "#7c5800",
+                "surface-dim": "#dadadc",
+                "surface-bright": "#f9f9fc",
+                "surface-container-low": "#f3f3f6",
+                "surface-tint": "#3a5f94",
+                "error": "#ba1a1a",
+                "primary": "#001e40",
+                "primary-container": "#003366",
+                "secondary-container": "#feb700",
+                "inverse-primary": "#a7c8ff",
+                "on-primary": "#ffffff",
+                "surface-container-lowest": "#ffffff",
+                "error-container": "#ffdad6",
+                "on-tertiary-fixed": "#181c1e",
+                "on-primary-container": "#799dd6",
+                "on-tertiary": "#ffffff",
+                "surface-container-highest": "#e2e2e5",
+                "inverse-surface": "#2f3133",
+                "primary-fixed-dim": "#a7c8ff",
+                "on-secondary-container": "#6b4b00",
+                "on-tertiary-container": "#999c9f",
+                "tertiary-container": "#303436",
+                "tertiary-fixed-dim": "#c3c7ca",
+                "on-error-container": "#93000a",
+                "tertiary-fixed": "#e0e3e6",
+                "surface-container": "#eeeef0",
+                "outline-variant": "#c3c6d1",
+                "surface": "#f9f9fc",
+                "on-secondary": "#ffffff",
+                "on-surface": "#1a1c1e",
+                "surface-container-high": "#e8e8ea",
+                "on-secondary-fixed": "#271900"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "xs": "4px",
+                "md": "24px",
+                "margin-mobile": "16px",
+                "margin-desktop": "64px",
+                "sm": "12px",
+                "base": "8px",
+                "gutter": "24px",
+                "xl": "80px",
+                "lg": "48px",
+                "container-max": "1280px"
+        },
+        "fontFamily": {
+                "label-bold": [
+                        "Montserrat", "sans-serif"
+                ],
+                "body-lg": [
+                        "Inter", "sans-serif"
+                ],
+                "headline-xl": [
+                        "Montserrat", "sans-serif"
+                ],
+                "headline-lg-mobile": [
+                        "Montserrat", "sans-serif"
+                ],
+                "label-sm": [
+                        "JetBrains Mono", "monospace"
+                ],
+                "headline-md": [
+                        "Montserrat", "sans-serif"
+                ],
+                "body-md": [
+                        "Inter", "sans-serif"
+                ],
+                "headline-lg": [
+                        "Montserrat", "sans-serif"
+                ],
+                "display-lg": ["Montserrat", "sans-serif"],
+                "display-lg-mobile": ["Montserrat", "sans-serif"],
+                "button": ["Montserrat", "sans-serif"],
+                "label-md": ["JetBrains Mono", "monospace"]
+        },
+        "fontSize": {
+                "label-bold": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-xl": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "28px",
+                        {
+                                "lineHeight": "36px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                "display-lg-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                "button": ["16px", { "lineHeight": "24px", "fontWeight": "800", "textTransform": "uppercase" }],
+                "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }]
+        }
+},
+    },
+  }
+</script>
+<style>
+        /* Base styles mapping tailwind font configs */
+        .font-button { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 16px; line-height: 24px; text-transform: uppercase; }
+        .font-display-lg { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 64px; line-height: 72px; letter-spacing: -0.02em; }
+        .font-display-lg-mobile { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 40px; line-height: 48px; letter-spacing: -0.02em; }
+        .font-headline-lg { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 40px; line-height: 48px; }
+        .font-headline-lg-mobile { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 32px; line-height: 40px; }
+        .font-headline-md { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 24px; line-height: 32px; }
+        .font-body-lg { font-family: 'Inter', sans-serif; font-weight: 400; font-size: 18px; line-height: 28px; }
+        .font-body-md { font-family: 'Inter', sans-serif; font-weight: 400; font-size: 16px; line-height: 24px; }
+        .font-label-md { font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 14px; line-height: 20px; letter-spacing: 0.05em; }
+        
+        /* Custom Utilities */
+        .btn-primary {
+            background-color: #feb700;
+            color: #001e40;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+        .btn-primary:hover {
+            box-shadow: 2px 2px 0px 0px #001e40;
+            transform: translate(-1px, -1px);
+        }
+        .btn-secondary {
+            background-color: transparent;
+            color: #003366;
+            border: 2px solid #003366;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+        .btn-secondary:hover {
+            background-color: #f3f3f6;
+        }
+        .btn-secondary-dark {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+        .btn-secondary-dark:hover {
+            background-color: rgba(255,255,255,0.1);
+        }
+        
+        /* Scroll animations */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+            will-change: opacity, transform;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        /* Hide scrollbar for gallery */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- 1. TopNavBar -->
+<header class="bg-surface-container-lowest border-b border-surface-container-highest flex justify-between items-center h-[80px] px-gutter w-full top-0 sticky z-50 transition-all duration-300 ease-in-out" id="navbar">
+<div class="max-w-container-max mx-auto w-full flex justify-between items-center">
+<!-- Logo -->
+<a class="flex items-center gap-2" href="#">
+<img alt="Proyectos y Obras Nalora SL" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvRxIqj-RXN_6ivRRXTqCjSRn74zHNZCRQQUzRAnvv18ewB4E8VhyKuy7FD4b7ZuGDjfKLwevD_qETo3WBtrGiooKLl6Rc82uU7Z2yTiBoko1armydSlw4npG3sY-fXOcHkoZRy-Yp5lgkG4VCcQ18Yy-78avJYeEWumPCAcSay6FKPTQ-5F4qIRqYJfyzH0qm9LoOhnsIrwd771TRDCtw6Sv5UwNdyBlnmq9r1KBUayuGf-RkhmUJky_ad691CYAILJnhogjCpwk"/>
+</a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex items-center gap-md">
+<a class="font-button text-primary border-b-2 border-primary pb-1" href="#servicios">Servicios</a>
+<a class="font-button text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors px-2 py-1 rounded" href="#trabajos">Proyectos</a>
+<a class="font-button text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors px-2 py-1 rounded" href="#nosotros">Nosotros</a>
+<a class="font-button text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors px-2 py-1 rounded" href="#contacto">Contacto</a>
+</nav>
+<!-- Primary CTA -->
+<a class="btn-primary font-button px-sm py-2 text-sm md:px-md md:py-sm hidden sm:inline-block" href="#contacto">PRESUPUESTO</a>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface p-2 rounded hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- 2. Hero Section -->
+<section class="relative h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0 bg-primary-container">
+<div class="w-full h-full bg-cover bg-center opacity-40" data-alt="A modern, high-end luxury kitchen renovation with sleek dark gray cabinets, a large white marble island, and warm LED strip lighting under the counters. The scene is shot from a wide angle, showcasing a pristine, finished construction project. High contrast, professional architectural photography style, evoking a sense of premium quality and structural integrity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhJgnzBipuOq96gleF_9NYZsR2j_Vh9PG4B98iVNxlcUZA42LLE6Gg7JBE6Q1S-s612twpvm_jtK0o2d72JEdrHOoL9D4j-QvmpUANaGJL8vyiYA6N6m7psSNaittrH6AtJTLhnu9JjiqScJaL9zpy9LlEK1MuN8DH4ykJw0Gnjb7Ha3KekvkU2ggcWBuPEkgGHizue-pzE7FKhYeOPw27TOueGefFnji8cL6wmCQZUrCksjYdYK0YhMhd4E6VqATfewwvd54aAYA')"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max px-gutter text-center flex flex-col items-center pt-xl">
+<h1 class="font-display-lg-mobile md:font-display-lg text-white mb-sm max-w-4xl text-balance">Tu reforma en Galapagar y alrededores, con garantía y sin sorpresas.</h1>
+<p class="font-body-lg text-surface-container-highest mb-lg max-w-2xl text-balance">Reformas integrales, fontanería y reparaciones urgentes. Presupuesto gratuito en 24h.</p>
+<div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+<a class="btn-primary font-button px-lg py-sm text-center flex items-center justify-center gap-2" href="#contacto">
+                        Solicitar presupuesto gratis
+                        <span class="material-symbols-outlined text-xl">arrow_forward</span>
+</a>
+<a class="btn-secondary-dark font-button px-lg py-sm text-center" href="#trabajos">Ver trabajos realizados</a>
+</div>
+</div>
+<!-- Trust Bar -->
+<div class="absolute bottom-0 left-0 w-full bg-primary-container/80 backdrop-blur-sm border-t border-white/10 py-md z-20">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-md text-white text-center">
+<div class="flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span class="font-button text-sm">10+ AÑOS DE EXPERIENCIA</span>
+</div>
+<div class="flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">request_quote</span>
+<span class="font-button text-sm">PRESUPUESTO SIN COMPROMISO</span>
+</div>
+<div class="flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-button text-sm">GARANTÍA TOTAL</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Services -->
+<section class="py-xl px-gutter bg-surface" id="servicios">
+<div class="max-w-container-max mx-auto fade-in-section">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-on-surface mb-xs">¿Qué podemos hacer por ti?</h2>
+<div class="w-16 h-1 bg-secondary-container mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Card 1 -->
+<div class="bg-white rounded-lg border border-surface-container-highest hover:border-on-surface hover:border-2 transition-all group overflow-hidden flex flex-col relative h-full">
+<div class="h-48 w-full bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center" data-alt="A bright, modern open-concept living room and kitchen undergoing a comprehensive renovation. Sunlight streams through large windows, highlighting pristine new hardwood floors and freshly painted white walls. The scene feels structurally solid and meticulously crafted, fitting a high-end corporate construction firm's portfolio." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQO9a0PCCuUpS2y5knD4IY4HSIyJOtHLIpKOS0EyLxLYzLq8DtfgPQBtAUMczih-Lw-33_UfDZM8o7Gz1vHBjVcLhiFX7KinYoGMFFe5J92B04YbXfimtjeKBVd5GlEt0-h8VlnIG8HhpNeMDuu7aJWNMTMf-r4KDnJHamzr9q3E4sw6x5tGpIUcYJUmc2Pcz5Eir1Ndo7jmb6AO8MU25aEAhi8KPfK3_v9spehyhheXRy0ao_4vnFM5ZY9darCQ9YDixe6Cmc9KU')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<span class="material-symbols-outlined absolute bottom-4 left-4 text-white text-4xl" style="font-variation-settings: 'FILL' 1;">architecture</span>
+</div>
+<div class="p-md flex-grow flex flex-col">
+<h3 class="font-headline-md text-on-surface mb-2">Reformas Integrales</h3>
+<p class="font-body-md text-on-surface-variant flex-grow">Transformación completa de cocinas, baños, locales comerciales y viviendas. Gestión integral del proyecto de principio a fin.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white rounded-lg border border-surface-container-highest hover:border-on-surface hover:border-2 transition-all group overflow-hidden flex flex-col relative h-full">
+<div class="h-48 w-full bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center" data-alt="Close up of a newly installed, modern matte black faucet over a pristine white ceramic bathroom sink. Clean lines, professional plumbing work, well-lit with natural light reflecting off the chrome details. Conveys precision and high-quality craftsmanship in plumbing installation." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB5neaW0ZE6DbpijbywtaI8HnUUCt8_F1nIu4fNIh39aKahKFVuq302-rcXv0grOQiqTSeBs5q9H4TGJItmuosARCZbNMbzGwW87i7Utnq0bgZnck6P6Qg5M3S_-nWIG6uLEvXpQEdlPHF8Udwjmh-DMVwJT2zN4uRFKVDdwbdGBNKRw3b3nBFiJ59PyrTeTzNwDV_A9iGXIPQimuM4fr_a-nPajKESdPYxosZGLpwatey_j12ZNEclFG4JJEvOK9kXEgwm4qIXWuM')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<span class="material-symbols-outlined absolute bottom-4 left-4 text-white text-4xl" style="font-variation-settings: 'FILL' 1;">plumbing</span>
+</div>
+<div class="p-md flex-grow flex flex-col">
+<h3 class="font-headline-md text-on-surface mb-2">Fontanería</h3>
+<p class="font-body-md text-on-surface-variant flex-grow">Instalación completa, renovación de tuberías, y soluciones eficientes para sistemas de agua en su hogar o negocio.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white rounded-lg border border-surface-container-highest hover:border-on-surface hover:border-2 transition-all group overflow-hidden flex flex-col relative h-full">
+<div class="h-48 w-full bg-surface-container-high relative">
+<div class="w-full h-full bg-cover bg-center" data-alt="A professional construction worker in high-visibility gear holding a clipboard, standing in front of a clean, partially finished residential wall. The lighting is bright and reassuring. Focus is on rapid response and reliable emergency repair services for domestic issues." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAOrD7TRsCGE82T_ZsrZ4S40Zmn6l2ZI1HvDD-3_0HSSC3j51bY6FpmWvFkAelcOO5IRUFmV8StqE3HNFB7nlT_NNwPd6jB0mC0ncZiWrDYlMXyMgh5el1XE4PuoUcZQ_a-hfu1X8x-B9ntejPWBZvgjL0XKeszanf9YJWvnecOumWs6V31pWLgHiAelYUV76bty80IAf8EB529syf6Zs_FJ8Zq9upKA10TO9d8mDgmTuVY25qSfZ8osV63SJ0Zi0Tl5ejz5MDmgM8')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<span class="material-symbols-outlined absolute bottom-4 left-4 text-white text-4xl" style="font-variation-settings: 'FILL' 1;">emergency</span>
+</div>
+<div class="p-md flex-grow flex flex-col">
+<h3 class="font-headline-md text-on-surface mb-2">Reparaciones Urgentes</h3>
+<p class="font-body-md text-on-surface-variant flex-grow">Atención rápida para averías imprevistas, humedades y fugas. Soluciones estructurales inmediatas y duraderas.</p>
+</div>
+</div>
+</div>
+<div class="mt-lg text-center">
+<p class="font-body-lg text-on-surface mb-4">¿Tienes un proyecto diferente?</p>
+<a class="inline-block text-on-surface font-button border-b-4 border-secondary-container pb-1 hover:text-secondary-container transition-colors" href="#contacto">CUÉNTANOSLO</a>
+</div>
+</div>
+</section>
+<!-- 4. Gallery -->
+<section class="py-xl px-gutter bg-primary-container text-white" id="trabajos">
+<div class="max-w-container-max mx-auto fade-in-section">
+<div class="flex flex-col md:flex-row justify-between items-end mb-xl gap-4">
+<div>
+<h2 class="font-headline-lg-mobile md:font-headline-lg mb-xs">Así quedan nuestras obras</h2>
+<div class="w-16 h-1 bg-secondary-container"></div>
+</div>
+<a class="btn-secondary-dark font-button px-md py-sm" href="#contacto">Ver más trabajos</a>
+</div>
+<!-- Bento Grid Style -->
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-auto md:h-[600px]">
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-lg">
+<div class="w-full h-64 md:h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A stunning before-and-after composite showing a dated, dark 1990s bathroom transformed into a luxurious, modern spa-like space with large grey stone tiles, a glass walk-in shower, and matte black fixtures. High contrast, clean architectural lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC0I6amhIR72JiNrob5rUCV4OguaGSpFhX__vyRWcPPdwnxko-pTdxbKmfwoi2UFcA8rKk6iC3EawTp5AghXYiAczS3onQxOvcyBK7AdU9d4jFMyk0hDeUji6dz2cD5ILkzs_-Khfhoz1L2UdSLjgtB2tRIedRvPHiins968bJqHwBKQUyKku7UDeK3zsLPkabstM5jXDz_wRvP9UkdJEx5TM_zN22ZFkUmcYXy9P0WnQGsYN5PA8Z-5lR9o1mXTiHl4fcG5xyULIU')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-md">
+<span class="font-button text-white">Reforma Integral Baño</span>
+</div>
+</div>
+<div class="md:col-span-1 md:row-span-1 relative group overflow-hidden rounded-lg">
+<div class="w-full h-48 md:h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A beautifully finished outdoor terrace renovation featuring smooth concrete flooring, modern slatted wood fencing, and minimal outdoor lighting. Clean, precise construction work in a modern corporate style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuALRUPgIGx_gyS1by3lTLqwk4cS-gA1YEtzo01O8VKotk8HYfWd4fY2FGsd6HIWOiV2J7dGbcfnIjwZoYlHnSqEnI7NyIRm3M2GJnoHCM01uOSPOGmiBxCsSX6FKv0MWIn1p1F00fso60sEa0YV15YPO-juRhMdMniFqJIKKtNdV4tYrsWbCLBisG1LMIl9gl45IDPE3unOVnumR7zhzKqGyGMUYcDb361XYZ7kQUh6EIR2cZsbhGLbiq67d8zDvZWRcehCoDQ3hLA')"></div>
+</div>
+<div class="md:col-span-1 md:row-span-1 relative group overflow-hidden rounded-lg">
+<div class="w-full h-48 md:h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A newly installed modern central heating system manifold on a clean white wall, showcasing perfectly aligned copper pipes and polished brass valves. Represents precise plumbing and structural integrity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCfhnYEYOdCp23KhaPYN9Ger64_tnCIH5yTTO8XCAvqQl17oXg_zroaokvUmTAaDQlUfjCi1aQIW3kpzjIIIrZW-chKC36ZMwwfrRUEksyo-c6Xq-IbdZi7aNrna7yrJMLRZBt_CLoGXL3lqazROELgIJhCmOYOwpRxp0yB4I2QgPJQnCy7Qu2i3mCcAnTB9cQ7Ov_LhDr8AxEuXgX07qG8sQJT23rdcLnPSkug5oFlrjgm8W4zLzVJQlMjrxKvUmO4bwH4dnyWQN8')"></div>
+</div>
+<div class="md:col-span-2 md:row-span-1 relative group overflow-hidden rounded-lg">
+<div class="w-full h-48 md:h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A wide shot of a modern, minimalist living room with a freshly installed polished concrete floor and crisp white architectural walls. Natural light floods in, highlighting the flawless finish of the renovation." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDCRgAUaSD6VHVmsTLTV6Q7RntpDz_kIWPwKU1Tabcm6kdyoq5KWWXiIprp8NZTZXIR0QBrgsAnN73tR0Ol9rzz-qjlxzBukSis_WI533z-u_t9zuScKGp7ixYQDGtifUSksLPgmYI11zuti8TvC3BTbpSkzh9Tgf4vpHZxQauDNMEVRzEVWhsnBBf1D8cyAW3NhDGSM4F5SDTpP-2O-81PMdpV9B0p18Yxt4Y5ss0AFI-9Hp_oV3wT9vxW6aPA-4p0IS6iFOuzqE')"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Main Contact Form -->
+<section class="py-xl px-gutter bg-secondary-container relative overflow-hidden" id="contacto">
+<!-- Decorative structural lines -->
+<div class="absolute top-0 right-0 w-1/2 h-full border-l border-black/10 transform rotate-12 origin-top-right"></div>
+<div class="max-w-4xl mx-auto bg-white rounded-xl shadow-2xl p-md md:p-xl relative z-10 fade-in-section">
+<div class="text-center mb-lg">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-on-surface mb-2">Pide tu presupuesto gratis ahora</h2>
+<p class="font-body-lg text-on-surface-variant">Sin compromiso. Respuesta en &lt;24h</p>
+</div>
+<form class="space-y-md">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div>
+<label class="block font-label-md text-on-surface mb-xs uppercase">Nombre Completo</label>
+<input class="w-full rounded bg-surface border-surface-container-highest focus:border-secondary-container focus:ring-1 focus:ring-secondary-container transition-colors p-3" placeholder="Ej. Juan Pérez" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-on-surface mb-xs uppercase">Teléfono</label>
+<input class="w-full rounded bg-surface border-surface-container-highest focus:border-secondary-container focus:ring-1 focus:ring-secondary-container transition-colors p-3" placeholder="Ej. 600 000 000" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div>
+<label class="block font-label-md text-on-surface mb-xs uppercase">Email</label>
+<input class="w-full rounded bg-surface border-surface-container-highest focus:border-secondary-container focus:ring-1 focus:ring-secondary-container transition-colors p-3" placeholder="tu@email.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-md text-on-surface mb-xs uppercase">Tipo de Reforma</label>
+<select class="w-full rounded bg-surface border-surface-container-highest focus:border-secondary-container focus:ring-1 focus:ring-secondary-container transition-colors p-3">
+<option>Reforma Integral</option>
+<option>Baño</option>
+<option>Cocina</option>
+<option>Fontanería</option>
+<option>Reparación Urgente</option>
+<option>Otro</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-on-surface mb-xs uppercase">Cuéntanos tu proyecto</label>
+<textarea class="w-full rounded bg-surface border-surface-container-highest focus:border-secondary-container focus:ring-1 focus:ring-secondary-container transition-colors p-3" placeholder="Breve descripción de lo que necesitas..." rows="4"></textarea>
+</div>
+<button class="w-full btn-primary font-button py-4 text-lg" type="submit">QUIERO MI PRESUPUESTO GRATIS</button>
+<p class="text-xs text-center text-on-surface-variant font-body-md mt-2">Al enviar, aceptas nuestra política de privacidad.</p>
+</form>
+</div>
+</section>
+<!-- 10. Footer -->
+<footer class="bg-primary-container text-on-primary-container w-full py-lg px-gutter border-t-4 border-secondary-container">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg mb-lg border-b border-surface-tint/30 pb-lg">
+<!-- Brand -->
+<div class="col-span-1 md:col-span-1">
+<img alt="Nalora Logo" class="h-12 w-auto bg-white p-1 mb-4 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvRxIqj-RXN_6ivRRXTqCjSRn74zHNZCRQQUzRAnvv18ewB4E8VhyKuy7FD4b7ZuGDjfKLwevD_qETo3WBtrGiooKLl6Rc82uU7Z2yTiBoko1armydSlw4npG3sY-fXOcHkoZRy-Yp5lgkG4VCcQ18Yy-78avJYeEWumPCAcSay6FKPTQ-5F4qIRqYJfyzH0qm9LoOhnsIrwd771TRDCtw6Sv5UwNdyBlnmq9r1KBUayuGf-RkhmUJky_ad691CYAILJnhogjCpwk"/>
+<p class="font-body-md text-on-primary-container/80 text-sm mt-4">Construcción, reformas integrales y reparaciones en la sierra de Madrid.</p>
+</div>
+<!-- Contact -->
+<div class="col-span-1">
+<h4 class="font-button text-white mb-4">CONTACTO</h4>
+<ul class="space-y-2 font-body-md text-on-primary-container/80">
+<li><a class="hover:text-secondary-container transition-colors flex items-center gap-2" href="tel:+34675769032"><span class="material-symbols-outlined text-sm">phone</span> +34 675 769 032</a></li>
+<li><a class="hover:text-secondary-container transition-colors flex items-center gap-2" href="mailto:info@nalora.es"><span class="material-symbols-outlined text-sm">mail</span> info@nalora.es</a></li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">location_on</span> Galapagar, Madrid</li>
+</ul>
+</div>
+<!-- Links -->
+<div class="col-span-1">
+<h4 class="font-button text-white mb-4">ENLACES</h4>
+<ul class="space-y-2 font-body-md text-on-primary-container/80">
+<li><a class="hover:text-secondary-container transition-colors" href="#servicios">Servicios</a></li>
+<li><a class="hover:text-secondary-container transition-colors" href="#trabajos">Proyectos</a></li>
+<li><a class="hover:text-secondary-container transition-colors" href="#nosotros">Sobre Nosotros</a></li>
+</ul>
+</div>
+<!-- Legal & Social -->
+<div class="col-span-1">
+<h4 class="font-button text-white mb-4">LEGAL</h4>
+<ul class="space-y-2 font-body-md text-on-primary-container/80">
+<li><a class="hover:underline decoration-secondary-container decoration-2" href="#">Aviso Legal</a></li>
+<li><a class="hover:underline decoration-secondary-container decoration-2" href="#">Privacidad</a></li>
+<li><a class="hover:underline decoration-secondary-container decoration-2" href="#">Cookies</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center font-body-md text-sm text-on-primary-container/60">
+<p>© 2025 Proyectos y Obras Nalora SL. Todos los derechos reservados.</p>
+</div>
+</div>
+</footer>
+</main>
+<!-- Floating WhatsApp -->
+<a class="fixed bottom-6 right-6 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 transition-transform z-50 flex items-center justify-center" href="https://wa.me/34675769032">
+<!-- SVG for WhatsApp since Material Symbols doesn't have brand icons reliably -->
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+</a>
+<script>
+        // Simple scroll intersection observer for fade-in animations
+        document.addEventListener("DOMContentLoaded", function() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            document.querySelectorAll('.fade-in-section').forEach((element) => {
+                observer.observe(element);
+            });
+
+            // Sticky header dark mode toggle on scroll
+            const header = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('shadow-md');
+                } else {
+                    header.classList.remove('shadow-md');
+                }
+            });
+        });
+    </script>
+</body></html>
